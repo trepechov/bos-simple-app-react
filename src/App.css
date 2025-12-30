@@ -1,0 +1,39 @@
+.card {
+  padding: 2em;
+  border: 1px solid #333;
+  border-radius: 12px;
+  background-color: #1a1a1a;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.status-item {
+  padding: 0.5rem;
+  border-bottom: 1px solid #333;
+}
+
+.status-label {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.status-value {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .card {
+    background-color: #f9f9f9;
+    border-color: #eee;
+  }
+  .status-item {
+    border-bottom-color: #eee;
+  }
+}
